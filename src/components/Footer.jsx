@@ -7,10 +7,10 @@ export default function Footer({ t, lang, navigate }) {
       <div className="container footer-inner">
         <div className="footer-col brand-col">
           <div className="footer-brand">
-            <img src="/ganesha_logo.png" alt="Ganesh Logo" className="footer-logo-img" />
+            <img src="/bizfolio-icon.png" alt="BizFolio logo" className="footer-logo-img" />
             <div>
               <h3 className="footer-brand-title">{t.portalTitle}</h3>
-              <span className="footer-brand-sub">Art Finance Management Ecosystem</span>
+              <span className="footer-brand-sub">BizFolio · Finance Manager for Artists</span>
             </div>
           </div>
           <p className="footer-desc">
@@ -42,8 +42,8 @@ export default function Footer({ t, lang, navigate }) {
               : 'Are you a workshop owner looking to list your artisans & bookings?'}
           </p>
           <div className="footer-contact-box">
-            <span className="support-badge">AFM Support Desk</span>
-            <p className="support-phone">+91 98927 83192</p>
+            <span className="support-badge">BizFolio Support Desk</span>
+            <p className="support-phone">coderzhiveai@gmail.com</p>
             <span className="support-timing">Mon - Sat (10:00 AM - 8:00 PM)</span>
           </div>
         </div>
@@ -52,7 +52,7 @@ export default function Footer({ t, lang, navigate }) {
       <div className="footer-bottom-bar">
         <div className="container bottom-bar-inner">
           <p className="copyright-text">
-            © {new Date().getFullYear()} Art Finance Management. {t.allRightsReserved}
+            © {new Date().getFullYear()} BizFolio. {t.allRightsReserved}
           </p>
           <div className="portal-footer-links">
             {navigate && <>

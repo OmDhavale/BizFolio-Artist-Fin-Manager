@@ -9,7 +9,7 @@
 }
 .global-brand { display:flex; align-items:center; gap:11px; border:0; background:none; padding:0; cursor:pointer; text-align:left; color:#20231f; }
 .global-brand-mark { width:44px; height:44px; border-radius:14px; background:#fff3e7; display:grid; place-items:center; overflow:hidden; border:1px solid #f4dfca; }
-.global-brand-mark img { width:31px; height:36px; object-fit:contain; }
+.global-brand-mark img { width:35px; height:35px; object-fit:contain; }
 .global-brand-copy { display:flex; flex-direction:column; gap:2px; }
 .global-brand-copy strong { font-size:15px; font-weight:800; letter-spacing:-.35px; }
 .global-brand-copy small { color:#817c73; font-size:11px; font-weight:600; }

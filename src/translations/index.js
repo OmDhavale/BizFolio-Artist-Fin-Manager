@@ -3,7 +3,7 @@
 export const translations = {
   en: {
     portalTitle: "Mandal Portal",
-    portalSubtitle: "Art Finance Management · Real-Time Murtikar Directory",
+    portalSubtitle: "BizFolio · Real-Time Murtikar Directory",
     tagline: "Live directory of registered Murtikars, their workshop managers, and year-wise booking track records.",
 
     // Navigation
@@ -77,13 +77,13 @@ export const translations = {
     inquirySuccessMsg: "Inquiry saved! The workshop managers can now reach out to you directly.",
 
     // Footer
-    footerNote: "Direct real-time integration with Art Finance Management backend.",
+    footerNote: "Direct real-time integration with the BizFolio backend.",
     allRightsReserved: "All rights reserved. Ganpati Bappa Morya!"
   },
 
   mr: {
     portalTitle: "मंडळ पोर्टल",
-    portalSubtitle: "आर्ट फायनान्स मॅनेजमेंट · थेट मूर्तिकार माहिती",
+    portalSubtitle: "BizFolio · थेट मूर्तिकार माहिती",
     tagline: "नोंदणीकृत मूर्तिकार, कार्यशाळा व्यवस्थापक आणि वर्षनिहाय बुकिंग आकडेवारीची थेट माहिती.",
 
     // Navigation

@@ -1,4 +1,4 @@
-# Art Finance Management Website Update
+# BizFolio Website Update
 
 ## Routes
 - `/` — official promotional landing page

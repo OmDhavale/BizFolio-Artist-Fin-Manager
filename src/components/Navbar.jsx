@@ -3,7 +3,7 @@ import { IconCompare, IconCalendar, IconUsers, IconBriefcase } from './Icons';
 
 /**
  * Unified Mandal Portal navigation.
- * Combines the official AFM website links and the existing portal controls
+ * Combines the official BizFolio website links and the existing portal controls
  * so the portal renders a single header instead of two stacked navbars.
  */
 export default function Navbar({
@@ -34,13 +34,13 @@ export default function Navbar({
   return (
     <header className="site-header afm-single-header">
       <div className="afm-single-nav">
-        <button className="afm-brand" type="button" onClick={() => go('/')} aria-label="Art Finance Management home">
+        <button className="afm-brand" type="button" onClick={() => go('/')} aria-label="BizFolio home">
           <span className="afm-brand-mark">
-            <img src="/ganesha_logo.png" alt="" />
+            <img src="/bizfolio-icon.png" alt="" />
           </span>
           <span className="afm-brand-copy">
-            <strong>Art Finance Management</strong>
-            <small>Business tools for Murtikars</small>
+            <strong>BizFolio</strong>
+            <small>Finance Manager for Artists</small>
           </span>
         </button>
 

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import './GlobalNavbar.css';
-import logo from './assets/ganesha_logo.png';
+import logo from './assets/bizfolio-icon.png';
 
 export default function GlobalNavbar({ navigate, active = '' }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -12,11 +12,11 @@ export default function GlobalNavbar({ navigate, active = '' }) {
   return (
     <header className="global-header">
       <div className="global-nav-inner">
-        <button className="global-brand" onClick={() => go('/')} aria-label="Art Finance Management home">
+        <button className="global-brand" onClick={() => go('/')} aria-label="BizFolio home">
           <span className="global-brand-mark"><img src={logo} alt="" /></span>
           <span className="global-brand-copy">
-            <strong>Art Finance Management</strong>
-            <small>Business tools for Murtikars</small>
+            <strong>BizFolio</strong>
+            <small>Finance Manager for Artists</small>
           </span>
         </button>
 

@@ -23,13 +23,13 @@ export default function PrivacyPolicy({ navigate }) {
       <main className="legal-main">
         <div className="legal-hero">
           <span className="legal-kicker">
-            ART FINANCE MANAGEMENT
+            BIZFOLIO
           </span>
 
           <h1>Privacy Policy</h1>
 
           <p>
-            Your privacy matters to us. Learn how Art Finance Management
+            Your privacy matters to us. Learn how BizFolio
             collects, uses, stores and protects information when you use
             our mobile application and website.
           </p>
@@ -42,14 +42,14 @@ export default function PrivacyPolicy({ navigate }) {
           </div>
 
           <p>
-            Art Finance Management ("AFM", "we", "our" or "us") is a
+            BizFolio ("we", "our" or "us") is a
             business management platform designed for Ganpati Murtikars
             and idol-making workshops.
           </p>
 
           <p>
             This Privacy Policy explains how we handle information
-            collected through the Art Finance Management mobile
+            collected through the BizFolio mobile
             application, website and associated services (collectively,
             the "Services").
           </p>
@@ -101,7 +101,7 @@ export default function PrivacyPolicy({ navigate }) {
             <p>
               These records are maintained for business and accounting
               purposes. Recording a payment in the application does
-              not necessarily mean that AFM itself processes or
+              not necessarily mean that BizFolio itself processes or
               transfers that payment.
             </p>
 
@@ -152,7 +152,7 @@ export default function PrivacyPolicy({ navigate }) {
 
           <PolicySection id="mandal-portal" title="3. Mandal Portal and Public Information">
             <p>
-              Art Finance Management includes a Mandal Portal through
+              BizFolio includes a Mandal Portal through
               which visitors may explore selected Murtikar and workshop
               profiles and relevant booking information.
             </p>
@@ -248,8 +248,7 @@ export default function PrivacyPolicy({ navigate }) {
 
           <PolicySection id="account-deletion" title="7. Account Deletion">
             <p>
-              Users may request deletion of their Art Finance
-              Management accounts and associated personal information.
+              Users may request deletion of their BizFolio accounts and associated personal information.
             </p>
 
             <p>
@@ -297,7 +296,7 @@ export default function PrivacyPolicy({ navigate }) {
 
           <PolicySection id="children-privacy" title="9. Children's Privacy">
             <p>
-              Art Finance Management is designed primarily for
+              BizFolio is designed primarily for
               business users, Murtikars, workshop owners and authorized
               managers.
             </p>
@@ -346,7 +345,7 @@ export default function PrivacyPolicy({ navigate }) {
             </p>
 
             <p>
-              <strong>Art Finance Management</strong>
+              <strong>BizFolio</strong>
             </p>
 
             <p>
@@ -378,7 +377,7 @@ export function LegalFooter({ navigate, supportEmail }) {
   return (
     <footer className="legal-footer">
       <span>
-        © {new Date().getFullYear()} Art Finance Management
+        © {new Date().getFullYear()} BizFolio
       </span>
 
       <div>

@@ -5,7 +5,7 @@
 - Rebuilt the Mandal Portal navbar as one responsive header containing both the main website links and existing portal actions.
 - Preserved the existing directory, analytics, inquiry, comparison and language callbacks.
 - Added responsive collapse behavior for tablet/mobile widths.
-- Harmonized the Mandal Portal background, typography, hero colors, search controls and cards with the warm charcoal/orange AFM marketing website styling.
+- Harmonized the Mandal Portal background, typography, hero colors, search controls and cards with the warm charcoal/orange BizFolio marketing website styling.
 - Kept GlobalNavbar unchanged for Home, Privacy Policy and Delete Account pages.
 
 ## Files changed

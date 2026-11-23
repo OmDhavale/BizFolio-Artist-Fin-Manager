@@ -2842,7 +2842,7 @@
 
 
 /* =========================================================
-   AFM UNIFIED PORTAL HEADER + SHARED MARKETING VISUAL SYSTEM
+   BIZFOLIO UNIFIED PORTAL HEADER + SHARED MARKETING VISUAL SYSTEM
    ========================================================= */
 .app-layout {
   --portal-ink: #20231f;
@@ -3016,7 +3016,7 @@
 }
 .afm-mobile-toggle span { display: block; height: 2px; margin: 4px 0; border-radius: 2px; background: #34372f; }
 
-/* Bring the portal's visual language closer to the warm AFM landing page. */
+/* Bring the portal's visual language closer to the warm BizFolio landing page. */
 .app-layout .hero-banner {
   background: radial-gradient(circle at 88% 30%, rgba(194, 94, 39, .22), transparent 28%), linear-gradient(135deg, #171b19 0%, #252b26 100%);
 }
@@ -3087,3 +3087,8 @@
   .app-layout .hero-banner { padding-top: 36px; padding-bottom: 42px; }
   .app-layout .hero-heading { font-size: clamp(1.7rem, 7vw, 2.2rem); }
 }
+
+
+/* BizFolio brand mark sizing */
+.afm-brand-mark img { width: 36px; height: 36px; object-fit: contain; }
+.footer-logo-img { width: 42px; height: 42px; object-fit: contain; }
