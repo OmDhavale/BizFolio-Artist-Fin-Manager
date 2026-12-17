@@ -14,8 +14,8 @@ export default function Footer({ t, lang, navigate }) {
             </div>
           </div>
           <p className="footer-desc">
-            {lang === 'mr' 
-              ? 'महाराष्ट्रातील सर्व सार्वजनिक गणेश मंडळे, गृहनिर्माण संस्था आणि मूर्तिकार यांच्यातील विश्वासार्ह सेतू.' 
+            {lang === 'mr'
+              ? 'महाराष्ट्रातील सर्व सार्वजनिक गणेश मंडळे, गृहनिर्माण संस्था आणि मूर्तिकार यांच्यातील विश्वासार्ह सेतू.'
               : 'The premier discovery and verification portal connecting Ganesh Mandals with renowned master sculptors across Maharashtra.'}
           </p>
           <div className="blessing-badge">
@@ -25,20 +25,20 @@ export default function Footer({ t, lang, navigate }) {
         </div>
 
         <div className="footer-col">
-          <h4 className="footer-heading">{lang === 'mr' ? 'मंडळांसाठी मार्गदर्शक' : 'Mandal Guidelines'}</h4>
+          {/* <h4 className="footer-heading">{lang === 'mr' ? 'मंडळांसाठी मार्गदर्शक' : 'Mandal Guidelines'}</h4>
           <ul className="footer-links">
             <li>✓ {lang === 'mr' ? 'अक्षय्य तृतीयेपूर्वी स्लॉट निश्चित करा' : 'Book slots before Akshaya Tritiya'}</li>
             <li>✓ {lang === 'mr' ? 'शाडू माती व विसर्जन नियमांची खात्री करा' : 'Verify 100% Eco Shadu Mati norms'}</li>
             <li>✓ {lang === 'mr' ? 'व्यवस्थापकांशी आगमन वेळेचे नियोजन करा' : 'Confirm arrival trolley dimensions'}</li>
             <li>✓ {lang === 'mr' ? 'वर्षनिहाय ट्रॅक रेकॉर्ड तपासून आगाऊ रक्कम द्या' : 'Review past years before token advance'}</li>
-          </ul>
+          </ul> */}
         </div>
 
         <div className="footer-col">
           <h4 className="footer-heading">{lang === 'mr' ? 'कार्यशाळा नोंदणी व संपर्क' : 'Artist Connect'}</h4>
           <p className="footer-text-sm">
-            {lang === 'mr' 
-              ? 'आपण मूर्तिकार आहात आणि आपली कार्यशाळा या पोर्टलवर नोंदवायची आहे?' 
+            {lang === 'mr'
+              ? 'आपण मूर्तिकार आहात आणि आपली कार्यशाळा या पोर्टलवर नोंदवायची आहे?'
               : 'Are you a workshop owner looking to list your artisans & bookings?'}
           </p>
           <div className="footer-contact-box">
